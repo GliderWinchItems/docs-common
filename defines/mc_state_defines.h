@@ -36,18 +36,18 @@ uc[2] - drum
 #define MC_TEST     (11 << 4)
 
 // Substate original names (12/03/26)
-#define MCS_INIT_OTO  ( 0 << 4);
-#define MCS_INIT_WAIT ( 1 << 4);
+#define MCS_INIT_OTO  ( 0 << 4)
+#define MCS_INIT_WAIT ( 1 << 4)
 
-#define MCS_SAFE_XXTO ( 0 << 4);
-#define MCS_SAFE_MAIN ( 1 << 4);
-#define MCS_SAFE_FROM ( 2 << 4);
+#define MCS_SAFE_XXTO ( 0 << 4)
+#define MCS_SAFE_MAIN ( 1 << 4)
+#define MCS_SAFE_FROM ( 2 << 4)
 
-#define MCS_PREP_XXTO ( 0 << 4);
-#define MCS_PREP_MAIN ( 1 << 4);
+#define MCS_PREP_XXTO ( 0 << 4)
+#define MCS_PREP_MAIN ( 1 << 4)
 
-#define MCS_ARM_XXTO  ( 0 << 4);
-#define MCS_ARM_MAIN  ( 1 << 4);
+#define MCS_ARMED_XXTO  ( 0 << 4)
+#define MCS_ARMED_MAIN  ( 1 << 4)
 
 
 /* GevcuTask states. Old definitions. */
